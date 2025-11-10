@@ -122,6 +122,14 @@ class MYPDF extends TCPDF
     $this->Cell(60, 4, $data['user']['address']['zip'], 0, true, 'L');
   }
 
+  public function Header()
+  {
+
+    $imagePath = 'http://localhost/net_pdf/7.jpg';
+
+    $this->Image($imagePath, $this->getPageWidth()/2.5, 6, 25, 25, 'JPG');
+  }
+
   function AddReciepientDetails($data)
   {
     $this->Cell($this->getPageWidth() - 30, 4, 'Customer', 0, true, 'R');
